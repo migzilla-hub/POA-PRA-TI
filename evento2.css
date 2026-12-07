@@ -1,0 +1,98 @@
+/*
+  POA PRA TI — EVENTO 02
+  A Sbørnia Kontr’Atracka
+  Direção visual: Frutiger Aero / ilha flutuante / teatro fantástico.
+
+  IMPORTANTE:
+  - Reutiliza evento1.css, que contém a identidade visual completa do site.
+  - Não importa style.css: esse arquivo é a folha da calculadora do projeto.
+  - Mantém o HTML atual de evento2.html.
+*/
+
+@import url("evento1.css");
+
+/* =========================================================
+   01. PALETA E BASE
+   ========================================================= */
+
+:root {
+    --sb-ink: #302052;
+    --sb-purple: #6937c8;
+    --sb-violet: #a36bea;
+    --sb-pink: #e5a9f4;
+    --sb-cyan: #7de5f6;
+    --sb-blue: #3db9e5;
+    --sb-green: #1bbd78;
+    --sb-lime: #d5ff82;
+    --sb-glass: rgba(255,255,255,.72);
+    --sb-glass-strong: rgba(255,255,255,.88);
+    --sb-line: rgba(255,255,255,.92);
+    --sb-shadow: 0 22px 60px rgba(69,42,133,.16);
+}
+
+body {
+    color: var(--sb-ink);
+}
+
+body > header,
+body > main,
+body > footer {
+    position: relative;
+    z-index: 2;
+}
+
+/* =========================================================
+   02. CABEÇALHO
+   ========================================================= */
+
+.header {
+    position: relative;
+    z-index: 20;
+    min-height: 76px;
+    margin: 18px auto 0;
+    padding: 12px clamp(20px, 5vw, 58px);
+    width: min( min(1180px, 94%), 1180px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+
+    border: 1px solid rgba(255,255,255,.95);
+    border-radius: 25px;
+    background:
+        linear-gradient(115deg, rgba(255,255,255,.91), rgba(255,255,255,.58)),
+        radial-gradient(circle at 8% 0%, rgba(213,255,130,.4), transparent 40%);
+    box-shadow:
+        0 12px 32px rgba(81,48,153,.12),
+        inset 0 2px 0 #fff,
+        inset 0 -5px 14px rgba(105,55,200,.06);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+.header .logo {
+    color: #5630a7;
+    font-size: 23px;
+    letter-spacing: 1.4px;
+    text-shadow: 0 2px 0 #fff;
+}
+
+.header .logo span {
+    color: #14a96b;
+}
+
+.header nav {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.header nav a {
+    padding: 9px 17px;
+    color: #51368a;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid transparent;
+    border-radius: 999px;
+
+}
